@@ -8,28 +8,28 @@
                 "coordinates": [
                     [
                         [
-                            -110.222,
-                            35.529
+                            -98.834,
+                            35.354
                         ],
                         [
-                            -109.566,
-                            34.066
+                            -97.798,
+                            35.295
                         ],
                         [
-                            -110.093,
-                            31.391
+                            -97.948,
+                            32.542
                         ],
                         [
-                            -112.358,
-                            31.572
+                            -100.353,
+                            30.404
                         ],
                         [
-                            -112.789,
-                            35.358
+                            -101.176,
+                            31.118
                         ],
                         [
-                            -110.222,
-                            35.529
+                            -98.834,
+                            35.354
                         ]
                     ]
                 ]
@@ -42,18 +42,69 @@
                 "severity": 5,
                 "altitudeLow1": null,
                 "altitudeLow2": null,
-                "altitudeHi1": 36000,
-                "altitudeHi2": 36000,
-                "movementDir": 180,
-                "movementSpd": 45,
-                "rawAirSigmet": "WSUS33 KKCI 020755\nMKCW WST 020755\nCONVECTIVE SIGMET 18W\nVALID UNTIL 0855Z\nAZ\nFROM 40NE INW-30SW SJN-60SE TUS-80WSW TUS-40ESE PGS-40NE INW\nAREA SEV EMBD TS MOV FROM 18045KT. TOPS TO FL360.\nWIND GUSTS TO 50KT POSS.",
+                "altitudeHi1": 35000,
+                "altitudeHi2": 35000,
+                "movementDir": 210,
+                "movementSpd": 55,
+                "rawAirSigmet": "WSUS32 KKCI 031055\nMKCC WST 031055\nCONVECTIVE SIGMET 15C\nVALID UNTIL 1155Z\nTX OK\nFROM 60W OKC-10WSW OKC-50WSW TTT-30WSW JCT-40WSW SJT-60W OKC\nAREA EMBD TS MOV FROM 21055KT. TOPS TO FL350.",
                 "validTimeTo": [
-                    "2026-12-02T08:55"
+                    "2026-12-03T11:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -94.207,
+                            32.224
+                        ],
+                        [
+                            -91.3,
+                            31.312
+                        ],
+                        [
+                            -92.886,
+                            29.68
+                        ],
+                        [
+                            -95.171,
+                            28.755
+                        ],
+                        [
+                            -96.31,
+                            29.425
+                        ],
+                        [
+                            -94.207,
+                            32.224
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 45000,
+                "altitudeHi2": 45000,
+                "movementDir": 200,
+                "movementSpd": 35,
+                "rawAirSigmet": "WSUS32 KKCI 031055\nMKCC WST 031055\nCONVECTIVE SIGMET 16C\nVALID UNTIL 1155Z\nMS LA TX AND LA TX CSTL WTRS\nFROM 30ESE GGG-50N LSU-30SSE LCH-60E PSX-40N PSX-30ESE GGG\nAREA TS MOV FROM 20035KT. TOPS ABV FL450.",
+                "validTimeTo": [
+                    "2026-12-03T11:55"
                 ]
             }
         }
     ],
     "metadata": {
-        "creationTime": "2026-12-02T08:42"
+        "creationTime": "2026-12-03T11:14"
     }
 }
