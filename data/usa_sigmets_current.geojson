@@ -42,14 +42,61 @@
                 "altitudeHi2": 12000,
                 "movementDir": 180,
                 "movementSpd": 0,
-                "rawAirSigmet": "WSUS05 KKCI 181054\nSLCW WS 181054\nSIGMET WHISKEY 3 VALID UNTIL 181454\nMT\nFROM 50SSE YQL TO 70W BIL TO 30E DLN TO 30N FCA TO 50SSE YQL\nOCNL SEV TURB BLW 120. DUE TO STG LOW LVL WNDS AND MTN WV ACT.\nCONDS CONTG BYD 1454Z.\n....",
+                "rawAirSigmet": "WSUS05 KKCI 181452\nSLCW WS 181452\nSIGMET WHISKEY 4 VALID UNTIL 181852\nMT\nFROM 50SSE YQL TO 70W BIL TO 30E DLN TO 30N FCA TO 50SSE YQL\nOCNL SEV TURB BLW 120. RPTD BY ACFT. CONDS CONTG BYD 1852Z.\n....",
                 "validTimeTo": [
-                    "2026-12-18T14:54"
+                    "2026-12-18T18:52"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -112.209,
+                            48.71
+                        ],
+                        [
+                            -110.295,
+                            46.577
+                        ],
+                        [
+                            -112.291,
+                            46.374
+                        ],
+                        [
+                            -114.18,
+                            48.709
+                        ],
+                        [
+                            -112.209,
+                            48.71
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "TURB",
+                "severity": 5,
+                "altitudeLow1": 33000,
+                "altitudeLow2": null,
+                "altitudeHi1": null,
+                "altitudeHi2": 43000,
+                "movementDir": 180,
+                "movementSpd": 0,
+                "rawAirSigmet": "WSUS05 KKCI 181539\nSLCY WS 181539\nSIGMET YANKEE 1 VALID UNTIL 181939\nMT\nFROM 60SSE YQL TO 40SW LWT TO 20SW HLN TO 30N FCA TO 60SSE YQL\nOCNL SEV TURB BTN FL330 AND FL430. DUE TO MTN WV ACT. RPTD BY\nACFT. CONDS CONTG BYD 1939Z.\n....",
+                "validTimeTo": [
+                    "2026-12-18T19:39"
                 ]
             }
         }
     ],
     "metadata": {
-        "creationTime": "2026-12-18T11:05"
+        "creationTime": "2026-12-18T17:37"
     }
 }
