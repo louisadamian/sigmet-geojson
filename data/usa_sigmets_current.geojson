@@ -8,28 +8,79 @@
                 "coordinates": [
                     [
                         [
-                            -111.132,
-                            45.241
+                            -91.022,
+                            33.707
                         ],
                         [
-                            -105.887,
-                            44.834
+                            -89.851,
+                            29.544
                         ],
                         [
-                            -103.18,
-                            39.495
+                            -98.984,
+                            26.56
                         ],
                         [
-                            -106.455,
-                            38.254
+                            -101.736,
+                            30.489
                         ],
                         [
-                            -112.65,
-                            42.87
+                            -91.022,
+                            33.707
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "TURB",
+                "severity": 5,
+                "altitudeLow1": 25000,
+                "altitudeLow2": null,
+                "altitudeHi1": null,
+                "altitudeHi2": 37000,
+                "movementDir": 180,
+                "movementSpd": 0,
+                "rawAirSigmet": "WSUS04 KKCI 201500\nDFWQ WS 201500\nSIGMET QUEBEC 3 VALID UNTIL 201900\nTX AR LA MS AND CSTL WTRS\nFROM 40WNW SQS TO 20SSE HRV TO 60SSE LRD TO 70ESE FST TO 40WNW\nSQS\nOCNL SEV TURB BTN FL250 AND FL370. DUE TO WNDSHR ASSOCD WITH\nJTST. RPTD BY ACFT. CONDS CONTG BYD 1900Z.\n....",
+                "validTimeTo": [
+                    "2026-12-20T19:00"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -104.339,
+                            44.913
                         ],
                         [
-                            -111.132,
-                            45.241
+                            -103.6,
+                            37.27
+                        ],
+                        [
+                            -108.1,
+                            36.75
+                        ],
+                        [
+                            -109.02,
+                            41.59
+                        ],
+                        [
+                            -114.49,
+                            42.48
+                        ],
+                        [
+                            -114.08,
+                            45.02
+                        ],
+                        [
+                            -104.339,
+                            44.913
                         ]
                     ]
                 ]
@@ -46,9 +97,9 @@
                 "altitudeHi2": 18000,
                 "movementDir": 180,
                 "movementSpd": 0,
-                "rawAirSigmet": "WSUS05 KKCI 200810\nSLCW WS 200810\nSIGMET WHISKEY 16 VALID UNTIL 201210\nID MT WY UT CO NE\nFROM 60E DLN TO 50E SHR TO 40S AKO TO 30ESE HBU TO PIH TO 60E DLN\nOCNL SEV TURB BLW FL180. DUE TO STG LOW LVL WNDS AND MTN WV ACT.\nRPTD BY B738. CONDS CONTG BYD 1210Z.\n....",
+                "rawAirSigmet": "WSUS05 KKCI 201507\nSLCW WS 201507\nSIGMET WHISKEY 19 VALID UNTIL 201907\nID MT WY UT CO NM\nFROM 80NW RAP TO TBE TO RSK TO OCS TO TWF TO LKT TO 80NW RAP\nOCNL SEV TURB BLW FL180. DUE TO STG LOW LVL WNDS AND MTN WV ACT\nAND STG UDDFS AND LLWS. RPTD BY ACFT. CONDS CONTG BYD 1907Z.\n....",
                 "validTimeTo": [
-                    "2026-12-20T12:10"
+                    "2026-12-20T19:07"
                 ]
             }
         },
@@ -59,24 +110,28 @@
                 "coordinates": [
                     [
                         [
-                            -92.192,
-                            33.064
+                            -95.35,
+                            29.96
                         ],
                         [
-                            -91.434,
-                            29.173
+                            -93.993,
+                            29.812
                         ],
                         [
-                            -99.42,
-                            26.482
+                            -91.168,
+                            28.235
                         ],
                         [
-                            -101.449,
-                            29.946
+                            -94.33,
+                            26.981
                         ],
                         [
-                            -92.192,
-                            33.064
+                            -97.309,
+                            28.208
+                        ],
+                        [
+                            -95.35,
+                            29.96
                         ]
                     ]
                 ]
@@ -85,22 +140,69 @@
                 "airSigmetId": null,
                 "airportIcao": "KKCI",
                 "airSigmetType": "SIGMET",
-                "hazard": "TURB",
+                "hazard": "CONVECTIVE",
                 "severity": 5,
-                "altitudeLow1": 25000,
+                "altitudeLow1": null,
                 "altitudeLow2": null,
-                "altitudeHi1": null,
-                "altitudeHi2": 34000,
-                "movementDir": 180,
-                "movementSpd": 0,
-                "rawAirSigmet": "WSUS04 KKCI 201109\nDFWQ WS 201109\nSIGMET QUEBEC 2 VALID UNTIL 201509\nTX AR LA AND CSTL WTRS\nFROM 30ESE ELD TO 70W LEV TO 60S LRD TO 50NW DLF TO 30ESE ELD\nOCNL SEV TURB BTN FL250 AND FL340. DUE TO WNDSHR ASSOCD WITH\nJTST. CONDS CONTG BYD 1509Z.\n....",
+                "altitudeHi1": 29000,
+                "altitudeHi2": 29000,
+                "movementDir": 250,
+                "movementSpd": 50,
+                "rawAirSigmet": "WSUS32 KKCI 201655\nMKCC WST 201655\nCONVECTIVE SIGMET 3C\nVALID UNTIL 1755Z\nTX AND LA TX CSTL WTRS\nFROM IAH-50WSW LCH-80SW LEV-150SE PSX-20NNE CRP-IAH\nAREA EMBD TS MOV FROM 25050KT. TOPS TO FL290.",
                 "validTimeTo": [
-                    "2026-12-20T15:09"
+                    "2026-12-20T17:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -124.489,
+                            44.449
+                        ],
+                        [
+                            -124.23,
+                            40.337
+                        ],
+                        [
+                            -126.861,
+                            40.64
+                        ],
+                        [
+                            -126.605,
+                            43.771
+                        ],
+                        [
+                            -124.489,
+                            44.449
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 24000,
+                "altitudeHi2": 24000,
+                "movementDir": 250,
+                "movementSpd": 50,
+                "rawAirSigmet": "WSUS33 KKCI 201655\nMKCW WST 201655\nCONVECTIVE SIGMET 1W\nVALID UNTIL 1755Z\nCA OR AND CSTL WTRS\nFROM 20WSW ONP-20S FOT-120W FOT-120WSW ONP-20WSW ONP\nAREA TS MOV FROM 25050KT. TOPS TO FL240.",
+                "validTimeTo": [
+                    "2026-12-20T17:55"
                 ]
             }
         }
     ],
     "metadata": {
-        "creationTime": "2026-12-20T11:57"
+        "creationTime": "2026-12-20T17:08"
     }
 }
