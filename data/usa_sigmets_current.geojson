@@ -8,24 +8,28 @@
                 "coordinates": [
                     [
                         [
-                            -123.266,
-                            43.092
+                            -70.03,
+                            38.285
                         ],
                         [
-                            -122.813,
-                            39.402
+                            -70.03,
+                            37.121
                         ],
                         [
-                            -124.836,
-                            38.519
+                            -72.445,
+                            34.891
                         ],
                         [
-                            -125.809,
-                            41.836
+                            -73.367,
+                            35.242
                         ],
                         [
-                            -123.266,
-                            43.092
+                            -72.073,
+                            38.158
+                        ],
+                        [
+                            -70.03,
+                            38.285
                         ]
                     ]
                 ]
@@ -38,18 +42,65 @@
                 "severity": 5,
                 "altitudeLow1": null,
                 "altitudeLow2": null,
-                "altitudeHi1": 25000,
-                "altitudeHi2": 25000,
-                "movementDir": 250,
-                "movementSpd": 45,
-                "rawAirSigmet": "WSUS33 KKCI 292155\nMKCW WST 292155\nCONVECTIVE SIGMET 3W\nVALID UNTIL 2255Z\nCA OR AND CSTL WTRS\nFROM 40NNW OED-30NE ENI-80WSW ENI-100NW FOT-40NNW OED\nAREA EMBD TS MOV FROM 25045KT. TOPS TO FL250.",
+                "altitudeHi1": 30000,
+                "altitudeHi2": 30000,
+                "movementDir": 230,
+                "movementSpd": 25,
+                "rawAirSigmet": "WSUS31 KKCI 300255\nMKCE WST 300255\nCONVECTIVE SIGMET 2E\nVALID UNTIL 0355Z\nMA RI DE NJ NY MD NC VA CSTL WTRS\nFROM 180S ACK-250S ACK-200ESE ECG-150ESE ECG-140ESE SIE-180S ACK\nAREA TS MOV FROM 23025KT. TOPS TO FL300.",
                 "validTimeTo": [
-                    "2026-12-29T22:55"
+                    "2026-12-30T03:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -113.122,
+                            39.769
+                        ],
+                        [
+                            -114.593,
+                            35.884
+                        ],
+                        [
+                            -123.469,
+                            35.116
+                        ],
+                        [
+                            -124.875,
+                            39.434
+                        ],
+                        [
+                            -113.122,
+                            39.769
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "TURB",
+                "severity": 5,
+                "altitudeLow1": 22000,
+                "altitudeLow2": null,
+                "altitudeHi1": null,
+                "altitudeHi2": 35000,
+                "movementDir": 180,
+                "movementSpd": 0,
+                "rawAirSigmet": "WSUS06 KKCI 300310\nSFON WS 300310\nSIGMET NOVEMBER 1 VALID UNTIL 300710\nCA NV UT AZ AND CSTL WTRS\nFROM 40NW DTA TO 30ESE LAS TO 130SW SNS TO 80SSW FOT TO 40NW DTA\nOCNL SEV TURB BTN FL220 AND FL350. DUE TO MTN WV ACT. RPTD BY\nACFT. CONDS CONTG BYD 0710Z.\n....",
+                "validTimeTo": [
+                    "2026-12-30T07:10"
                 ]
             }
         }
     ],
     "metadata": {
-        "creationTime": "2026-12-29T22:39"
+        "creationTime": "2026-12-30T03:24"
     }
 }
