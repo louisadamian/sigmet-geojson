@@ -1,0 +1,106 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -70.03,
+                            38.285
+                        ],
+                        [
+                            -70.03,
+                            37.121
+                        ],
+                        [
+                            -72.445,
+                            34.891
+                        ],
+                        [
+                            -73.367,
+                            35.242
+                        ],
+                        [
+                            -72.073,
+                            38.158
+                        ],
+                        [
+                            -70.03,
+                            38.285
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 30000,
+                "altitudeHi2": 30000,
+                "movementDir": 230,
+                "movementSpd": 25,
+                "rawAirSigmet": "WSUS31 KKCI 300255\nMKCE WST 300255\nCONVECTIVE SIGMET 2E\nVALID UNTIL 0355Z\nMA RI DE NJ NY MD NC VA CSTL WTRS\nFROM 180S ACK-250S ACK-200ESE ECG-150ESE ECG-140ESE SIE-180S ACK\nAREA TS MOV FROM 23025KT. TOPS TO FL300.",
+                "validTimeTo": [
+                    "2026-12-30T03:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -113.122,
+                            39.769
+                        ],
+                        [
+                            -114.593,
+                            35.884
+                        ],
+                        [
+                            -123.469,
+                            35.116
+                        ],
+                        [
+                            -124.875,
+                            39.434
+                        ],
+                        [
+                            -113.122,
+                            39.769
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "TURB",
+                "severity": 5,
+                "altitudeLow1": 22000,
+                "altitudeLow2": null,
+                "altitudeHi1": null,
+                "altitudeHi2": 35000,
+                "movementDir": 180,
+                "movementSpd": 0,
+                "rawAirSigmet": "WSUS06 KKCI 300310\nSFON WS 300310\nSIGMET NOVEMBER 1 VALID UNTIL 300710\nCA NV UT AZ AND CSTL WTRS\nFROM 40NW DTA TO 30ESE LAS TO 130SW SNS TO 80SSW FOT TO 40NW DTA\nOCNL SEV TURB BTN FL220 AND FL350. DUE TO MTN WV ACT. RPTD BY\nACFT. CONDS CONTG BYD 0710Z.\n....",
+                "validTimeTo": [
+                    "2026-12-30T07:10"
+                ]
+            }
+        }
+    ],
+    "metadata": {
+        "creationTime": "2026-12-30T03:24"
+    }
+}
