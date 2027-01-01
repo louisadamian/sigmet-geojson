@@ -8,24 +8,28 @@
                 "coordinates": [
                     [
                         [
-                            -122.24,
-                            41.265
+                            -119.82,
+                            36.88
                         ],
                         [
-                            -121.032,
-                            40.484
+                            -117.327,
+                            35.503
                         ],
                         [
-                            -122.003,
-                            38.792
+                            -117.23,
+                            32.78
                         ],
                         [
-                            -122.64,
-                            39.969
+                            -121.159,
+                            31.571
                         ],
                         [
-                            -122.24,
-                            41.265
+                            -124.054,
+                            35.79
+                        ],
+                        [
+                            -119.82,
+                            36.88
                         ]
                     ]
                 ]
@@ -38,13 +42,13 @@
                 "severity": 5,
                 "altitudeLow1": null,
                 "altitudeLow2": null,
-                "altitudeHi1": 23000,
-                "altitudeHi2": 23000,
-                "movementDir": 250,
-                "movementSpd": 15,
-                "rawAirSigmet": "WSUS33 KKCI 010255\nMKCW WST 010255\nCONVECTIVE SIGMET 7W\nVALID UNTIL 0355Z\nCA\nFROM 70N RBL-60ENE RBL-30NW SAC-20WSW RBL-70N RBL\nAREA EMBD TS MOV FROM 25015KT. TOPS TO FL230.",
+                "altitudeHi1": 35000,
+                "altitudeHi2": 35000,
+                "movementDir": 190,
+                "movementSpd": 40,
+                "rawAirSigmet": "WSUS33 KKCI 011155\nMKCW WST 011155\nCONVECTIVE SIGMET 27W\nVALID UNTIL 1255Z\nCA AND CSTL WTRS\nFROM CZQ-60NW HEC-MZB-190SSW RZS-130WSW SNS-CZQ\nAREA SEV EMBD TS MOV FROM 19040KT. TOPS TO FL350.\nTORNADOES...HAIL TO 1 IN...WIND GUSTS TO 50KT POSS.\nREFER INTL SIGMET GOLF SERIES.",
                 "validTimeTo": [
-                    "2027-01-01T03:55"
+                    "2027-01-01T12:55"
                 ]
             }
         },
@@ -55,28 +59,24 @@
                 "coordinates": [
                     [
                         [
-                            -123.858,
-                            43.923
+                            -125.165,
+                            42.458
                         ],
                         [
-                            -122.494,
-                            42.609
+                            -123.943,
+                            42.15
                         ],
                         [
-                            -123.216,
-                            40.991
+                            -125.412,
+                            39.03
                         ],
                         [
-                            -124.23,
-                            39.838
+                            -126.349,
+                            39.003
                         ],
                         [
-                            -125.869,
-                            41.157
-                        ],
-                        [
-                            -123.858,
-                            43.923
+                            -125.165,
+                            42.458
                         ]
                     ]
                 ]
@@ -89,18 +89,65 @@
                 "severity": 5,
                 "altitudeLow1": null,
                 "altitudeLow2": null,
-                "altitudeHi1": 26000,
-                "altitudeHi2": 26000,
-                "movementDir": 250,
-                "movementSpd": 30,
-                "rawAirSigmet": "WSUS33 KKCI 010255\nMKCW WST 010255\nCONVECTIVE SIGMET 6W\nVALID UNTIL 0355Z\nCA OR AND CSTL WTRS\nFROM 30WSW EUG-20ENE OED-50ENE FOT-50S FOT-80WNW FOT-30WSW EUG\nAREA TS MOV FROM 25030KT. TOPS TO FL260.",
+                "altitudeHi1": 25000,
+                "altitudeHi2": 25000,
+                "movementDir": 180,
+                "movementSpd": 15,
+                "rawAirSigmet": "WSUS33 KKCI 011155\nMKCW WST 011155\nCONVECTIVE SIGMET 28W\nVALID UNTIL 1255Z\nCA OR AND CSTL WTRS\nFROM 100W OED-50WSW OED-100W ENI-140SW FOT-100W OED\nAREA TS MOV FROM 18015KT. TOPS TO FL250.",
                 "validTimeTo": [
-                    "2027-01-01T03:55"
+                    "2027-01-01T12:55"
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -124.438,
+                            47.409
+                        ],
+                        [
+                            -124.726,
+                            45.049
+                        ],
+                        [
+                            -126.249,
+                            45.182
+                        ],
+                        [
+                            -126.099,
+                            46.933
+                        ],
+                        [
+                            -124.438,
+                            47.409
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "airSigmetId": null,
+                "airportIcao": "KKCI",
+                "airSigmetType": "SIGMET",
+                "hazard": "CONVECTIVE",
+                "severity": 5,
+                "altitudeLow1": null,
+                "altitudeLow2": null,
+                "altitudeHi1": 28000,
+                "altitudeHi2": 28000,
+                "movementDir": 180,
+                "movementSpd": 20,
+                "rawAirSigmet": "WSUS33 KKCI 011155\nMKCW WST 011155\nCONVECTIVE SIGMET 29W\nVALID UNTIL 1255Z\nOR WA CSTL WTRS\nFROM 30NNW HQM-40NW ONP-100WNW ONP-80W HQM-30NNW HQM\nAREA TS MOV FROM 18020KT. TOPS TO FL280.",
+                "validTimeTo": [
+                    "2027-01-01T12:55"
                 ]
             }
         }
     ],
     "metadata": {
-        "creationTime": "2027-01-01T03:41"
+        "creationTime": "2027-01-01T12:30"
     }
 }
